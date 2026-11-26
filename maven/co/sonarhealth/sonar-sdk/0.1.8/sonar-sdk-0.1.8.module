@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "co.sonarhealth",
+    "module": "sonar-sdk",
+    "version": "0.1.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "co.sonarhealth",
+          "module": "sonar-sync",
+          "version": {
+            "requires": "0.1.8"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonar-sdk-0.1.8.aar",
+          "url": "sonar-sdk-0.1.8.aar",
+          "size": 516375,
+          "sha512": "4db9b81c2ce9d6d66b1901e14d2c177dfb70e1369989c28248ae7a3029ac886fd7d3f36034af1a6994a8261e2086faca3029cfaa3d3e7c33b10fcb035e5360b3",
+          "sha256": "22033abccd81bbd06e89b54945083e63a620ba9dff3c1d7b69fe6a2c312f2d4b",
+          "sha1": "57210b40a1b5d7fa685e06e3f602f005f7232c39",
+          "md5": "cb170846233713bcf634ea1cda24b96b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.health.connect",
+          "module": "connect-client",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.11.2"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-process",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-ktx",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "co.sonarhealth",
+          "module": "sonar-sync",
+          "version": {
+            "requires": "0.1.8"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonar-sdk-0.1.8.aar",
+          "url": "sonar-sdk-0.1.8.aar",
+          "size": 516375,
+          "sha512": "4db9b81c2ce9d6d66b1901e14d2c177dfb70e1369989c28248ae7a3029ac886fd7d3f36034af1a6994a8261e2086faca3029cfaa3d3e7c33b10fcb035e5360b3",
+          "sha256": "22033abccd81bbd06e89b54945083e63a620ba9dff3c1d7b69fe6a2c312f2d4b",
+          "sha1": "57210b40a1b5d7fa685e06e3f602f005f7232c39",
+          "md5": "cb170846233713bcf634ea1cda24b96b"
+        }
+      ]
+    }
+  ]
+}

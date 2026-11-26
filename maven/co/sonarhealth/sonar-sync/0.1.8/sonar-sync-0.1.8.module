@@ -1,0 +1,89 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "co.sonarhealth",
+    "module": "sonar-sync",
+    "version": "0.1.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonar-sync-0.1.8.jar",
+          "url": "sonar-sync-0.1.8.jar",
+          "size": 91136,
+          "sha512": "633b9e2fb5dbb085aecdd70444ee6dd999e10a8e311c5d2b0258ae1aeff9974e65d27b029b7ebf98154496d37f50bc4e90e97858ca588c87ba0c5cbb2f5d8593",
+          "sha256": "66b9b23904d50a84b79430ac7fc2b1ff260b035e2607ff19432b4ecfee6e2216",
+          "sha1": "f278f28f7c8c39233990a8e1bc2aa632fa900caa",
+          "md5": "718fe5841d6cfbc16d43a7091f3cbf98"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sonar-sync-0.1.8.jar",
+          "url": "sonar-sync-0.1.8.jar",
+          "size": 91136,
+          "sha512": "633b9e2fb5dbb085aecdd70444ee6dd999e10a8e311c5d2b0258ae1aeff9974e65d27b029b7ebf98154496d37f50bc4e90e97858ca588c87ba0c5cbb2f5d8593",
+          "sha256": "66b9b23904d50a84b79430ac7fc2b1ff260b035e2607ff19432b4ecfee6e2216",
+          "sha1": "f278f28f7c8c39233990a8e1bc2aa632fa900caa",
+          "md5": "718fe5841d6cfbc16d43a7091f3cbf98"
+        }
+      ]
+    }
+  ]
+}
