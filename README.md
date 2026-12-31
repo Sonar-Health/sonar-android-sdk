@@ -32,7 +32,7 @@ dependencyResolutionManagement {
 
 ```kotlin
 dependencies {
-    implementation("co.sonarhealth:sonar-sdk:0.1.8")
+    implementation("co.sonarhealth:sonar-sdk:0.1.9")
 }
 ```
 
